@@ -1,0 +1,24 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+.kotlin/
+
+# Keep the final 10s demo clip; drop intermediate capture junk
+recordings/*
+!recordings/snake_gameplay_10s.mp4
+!recordings/.gitkeep
